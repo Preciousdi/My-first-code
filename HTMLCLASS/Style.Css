@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  background: rgb(92, 92, 202);
+  display: flex;
+  justify-content: center;
+  padding-top: 60px;
+}
+
+.card {
+  background: white;
+  width: 320px;
+  padding: 24px; 
+  border-radius: 19px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06); 
+}
+
+label {
+  display: block;
+  font-size: 13px; 
+  font-weight: 600; 
+  color: #4b5563; 
+  margin-bottom: 6px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px; /* Deeper padding for comfortable typing */
+  margin-bottom: 18px; /* Clean spacing before the next label */
+  border: 1px solid #d1d5db; /* Softer, light grey border border */
+  border-radius: 10px; /* Smooth, modern rounded corners */
+  font-size: 14px;
+  color: #1f2937; /* Darker text for maximum readability */
+  background-color: #f9fafb; /* Soft background tint */
+  box-sizing: border-box;
+  font-family: inherit;
+  transition: all 0.2s ease-in-out; /* Smooth transition effect for focus */
+}
+
+/* UPGRADED: Glowing interaction when user clicks into a field */
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #2563eb; /* Highlighting border match blue button */
+  background-color: #ffffff; /* Turns clean white when typing */
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15); /* Soft outer glow */
+}
+
+/* Specific styling for the textarea */
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.btn-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 12px; /* Cleaner spacing method for side-by-side buttons */
+}
+
+button {
+  padding: 10px 24px; /* Slightly larger targets */
+  background:#28A745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background:green;
+}
+
+/* NEW: Neutral styling for the Reset button */
+.btn-reset {
+  background:#F47174;
+}
+
+.btn-reset:hover {
+  background: #7a1e1e;
+}
+
+/* Message Box Styling */
+#output {
+  display: none; /* NEW: Hides the box completely until the button is clicked */
+  margin-top: 16px;
+  font-size: 14px;
+  color: #333;
+  text-align: center;
+  white-space: pre-line;
+  line-height: 1.5;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 9px;
+  background-color: #f3f4f6; 
+}

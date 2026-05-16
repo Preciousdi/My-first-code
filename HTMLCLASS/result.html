@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Greeting Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h2>Your Greeting</h2>
+        
+        <!-- The message will appear here -->
+        <p id="output" style="display: block;"></p>
+        
+        <div class="btn-wrap" style="margin-top: 20px;">
+            <!-- Button to go back to the first form page -->
+            <button onclick="window.location.href='index.html'">Go Back</button>
+        </div>
+    </div>
+
+    <script>
+        // Read the saved message from localStorage
+        let savedMessage = localStorage.getItem("greetingMessage");
+        
+        // If a message exists, display it inside the output element
+        if (savedMessage) {
+            document.getElementById("output").innerText = savedMessage;
+        } else {
+            document.getElementById("output").innerText = "No greeting found. Please fill out the form first.";
+        }
+    </script>
+</body>
+</html>
